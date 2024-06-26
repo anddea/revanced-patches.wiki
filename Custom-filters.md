@@ -1,6 +1,9 @@
 Custom filters should be separated by newline.
 
 ### YouTube
+Check for some available custom filters in [kazimmt's wiki](https://kazimmt.github.io/troubleshoot/yt-custom-filters/). 
+
+Other filters:
 <details>
 <summary>status_dot</summary>
 
