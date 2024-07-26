@@ -3,47 +3,60 @@
 
 # Custom branding icon
 
+YouTube (left) and YT Music (right)
+
 <img align="left" src="https://github.com/user-attachments/assets/594faabe-4588-44f7-ae18-3783ec955992" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/9ec7d708-a3f7-4eca-b0b6-e6eb1588b780" width="50"> 
 <b>AFN Blue</b> <br>
 Author: <a href="https://github.com/xafn">xafn</a>, <a href="https://github.com/MondayNitro">MondayNitro</a>
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/5544c32d-9c19-4112-bc2c-e5d55227494f" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/d1044240-d7aa-4c0b-a789-8a7e68630028" width="50"> 
 <b>AFN Red</b> <br>
 Author: <a href="https://github.com/xafn">xafn</a>, <a href="https://github.com/MondayNitro">MondayNitro</a>
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/0867b9ad-30e0-4140-9833-f119dbe48a25" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/7d71e1f4-614c-47e7-be96-ccef5cb8d3a2" width="50"> 
 <b>MMT</b> <br>
 Author: <a href="https://github.com/kazimmt">kazimmt</a>
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/64ac275d-be3d-4849-b6a2-033c45984865" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/095f7ca7-8cef-428b-9ac5-dc3c12ea7288" width="50"> 
 <b>MMT Blue</b> <br>
 Author: <a href="https://github.com/kazimmt">kazimmt</a>, bashinsky
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/0064ca0e-478c-47ad-b898-66ff5544bc7b" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/3d09a5b1-526f-4be9-81c6-5beb28449164" width="50"> 
 <b>MMT Green</b> <br>
 Author: <a href="https://github.com/kazimmt">kazimmt</a>, bashinsky
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/08492413-2b58-4bf0-b786-4c849ff5f90e" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/5b75fec0-50b3-478c-86c9-a08dbb67bfb4" width="50"> 
 <b>MMT Yellow</b> <br>
 Author: <a href="https://github.com/kazimmt">kazimmt</a>, bashinsky
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/145a81f5-3af2-4337-b12e-c6ae6186522e" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/78d74ed7-2a60-4643-86b5-dc9082e961f0" width="50"> 
 <b>Revancify Blue</b> <br>
 Author: <a href="https://github.com/decipher3114">decipher</a>, <a href="https://github.com/Xisrr1">Xisr</a>, <a href="https://github.com/MondayNitro">MondayNitro</a>
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/9868cb0d-b18e-4a3c-af40-92b207cd69c6" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/5fd2aa0a-146d-44f1-b04e-516d15f3ad47" width="50"> 
 <b>Revancify Red</b> <br>
 Author: <a href="https://github.com/decipher3114">decipher</a>, <a href="https://github.com/Xisrr1">Xisr</a>, <a href="https://github.com/MondayNitro">MondayNitro</a>
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/a55e1441-bcb1-4ad5-9a31-a597398ad5ad" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/676374fc-8114-4e49-bb15-3b5c69a916c0" width="50"> 
 <b>Revancify Yellow</b> <br>
 Author: <a href="https://github.com/Xisrr1">Xisr</a>
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/3922516a-1d5f-4c6a-ad73-ad7acd4dadbc" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/3851723f-b1fb-44b1-b324-cdfef9e155ee" width="50"> 
 <b>Vanced Black</b> <br>
 Author: <a href="https://github.com/TeamVanced">Vanced Team</a>
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/c9159af3-f382-4ba9-9a51-f5b5d10e7a33" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/aedd4072-fc7f-472a-9570-26687ce6a2a6" width="50"> 
 <b>Vanced Light</b> <br>
 Author: <a href="https://github.com/TeamVanced">Vanced Team</a>
 
