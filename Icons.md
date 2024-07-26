@@ -65,3 +65,37 @@ Author: <a href="https://github.com/TeamVanced">Vanced Team</a>
 <img align="left" src="https://github.com/user-attachments/assets/ebc31e2d-e3f8-4e7d-8a75-3903d7ece1eb" width="50"> 
 <img align="left" src="https://github.com/user-attachments/assets/5cf891d3-fc56-4870-8a55-28355712a0fc" width="50"> 
 <img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+
+# Shorts action buttons
+
+## Original Outline
+
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
