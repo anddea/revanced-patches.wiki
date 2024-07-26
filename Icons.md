@@ -50,11 +50,18 @@ Author: <a href="https://github.com/TeamVanced">Vanced Team</a>
 
 # Overlay buttons
 
+## Thin
+
 <img align="left" src="https://github.com/user-attachments/assets/177c1236-f9b2-436e-919c-e9062df5b218" width="50"> 
 <img align="left" src="https://github.com/user-attachments/assets/5099a654-2dd6-4956-8175-c930d35ba534" width="50"> 
-<img align="left" src="https://github.com/user-attachments/assets/5099a654-2dd6-4956-8175-c930d35ba534" width="50"> 
-<img align="left" src="https://github.com/user-attachments/assets/5099a654-2dd6-4956-8175-c930d35ba534" width="50"> 
-<img align="left" src="https://github.com/user-attachments/assets/5099a654-2dd6-4956-8175-c930d35ba534" width="50"> 
-<img align="left" src="https://github.com/user-attachments/assets/5099a654-2dd6-4956-8175-c930d35ba534" width="50"> 
-<img align="left" src="https://github.com/user-attachments/assets/5099a654-2dd6-4956-8175-c930d35ba534" width="50"> 
-<img align="left" src="https://github.com/user-attachments/assets/5099a654-2dd6-4956-8175-c930d35ba534" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/5967e63d-2b94-4cde-bb73-81f631be59f8" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/6b028aed-11d8-4962-8c1b-8d9735d0cf56" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/877b8a15-250f-49a3-a8e5-b15c062d9a26" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/f8b99c82-8aac-45bd-9559-73a1a780a012" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/e704811f-aaa7-46f2-9115-e4f0f577c38a" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/7b3c0f04-31e9-4662-ac44-3a283d6d063d" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/64a0378f-3387-47f9-a73d-eef50d771456" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/7404a4c8-50e4-4118-ab4b-b5327c1ee396" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/ebc31e2d-e3f8-4e7d-8a75-3903d7ece1eb" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/5cf891d3-fc56-4870-8a55-28355712a0fc" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
