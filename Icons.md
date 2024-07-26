@@ -1,5 +1,5 @@
 > [!NOTE]
-> Icons with their authors, including creators, designers who refined the icons, splash animation creators, etc. If someone is missing, let me know. Icons might take some time to load due to their high quality.
+> This page lists icons along with their respective images to visually showcase them and their authors, including creators, designers who refined the icons, and creators of splash animations, among others. This page was generated automatically. If you notice any missing information, please let me know. Please note that icons may take some time to load due to their high quality.
 
 # Custom branding icon
 
@@ -47,10 +47,50 @@ Author: <a href="https://github.com/TeamVanced">Vanced Team</a>
 <b>Vanced Light</b> <br>
 Author: <a href="https://github.com/TeamVanced">Vanced Team</a>
 
+<br><br>
 
 # Overlay buttons
 
+## Bold
+Author: Google, <a href="https://github.com/inotia00">inotia00</a>, <a href="https://github.com/anddea">anddea</a>
+
+<img align="left" src="https://github.com/user-attachments/assets/36f2c3e2-a75d-4ad1-9095-685abc9c7c66" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/71bc0b1a-45da-48e1-a8cb-4c45420efba7" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/9b0b75e6-8fcf-4943-ad37-d32695271dd6" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/f3f14429-0aa4-499c-895c-87998ff21ce2" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/579b3a41-db7f-42e4-8f5c-70928fb9020e" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/4069277c-f656-4d4e-a3c4-d06068df4932" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/e750c74f-1d2a-4507-a3c5-72128e377af8" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/61f816d6-2548-4606-a5cb-1081ea1fab44" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/0fe17e09-42de-483d-bcd8-3a84bcdb9cb6" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/b1682e3a-c82a-4408-b5cd-48f54930b574" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/ed108f95-90a3-49ef-b352-933dcd8d6f31" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/0b3b43fe-b931-49fc-92f5-ece7edec6093" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/a6b6d7be-be79-47e3-ab30-869fa128f5bd" width="50"> 
+
+<br><br>
+
+## Rounded
+Author: <a href="https://github.com/TeamVanced">Vanced Team</a>, <a href="https://www.figma.com/community/file/1166831539721848736?ref=svgrepo.com" target="_blank">Solar Icons</a> (<a href="https://www.figma.com/@480design">480 Design</a> & <a href="https://www.figma.com/@voidrainbow">R4IN80W</a>), <a href="https://github.com/anddea">anddea</a>
+
+<img align="left" src="https://github.com/user-attachments/assets/4bc5c48c-6e82-4a64-8996-edbc4ca5ac56" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/fdbbcaee-feaa-477d-8240-24ce763aac0e" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/3588a468-3a25-4cac-a901-8ba5e0f4f3c9" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/f122b735-9df0-4a96-9420-58f152f35352" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/baba2004-6fea-4225-8cb1-06a5da490db0" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/ce2cd07b-9769-4791-820d-ebd7f6bc39ea" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/2728d1a0-f7fb-4b16-8657-412121be714c" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/68a31ec3-c720-4a36-900c-4e07298b3de9" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/b0515d65-feda-409f-812c-f6af3469d2cb" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/549c99a7-eccb-4d6b-9029-86b227dc946c" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1cbddf1d-158a-4e33-8d76-4c68e5ac272a" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/42ba1d10-24cc-4cff-930a-b80c25e99011" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/0700a250-b215-4c83-8c1d-3b575e8f0e9b" width="50"> 
+
+<br><br>
+
 ## Thin
+Author: Google, <a href="https://github.com/anddea">anddea</a>
 
 <img align="left" src="https://github.com/user-attachments/assets/177c1236-f9b2-436e-919c-e9062df5b218" width="50"> 
 <img align="left" src="https://github.com/user-attachments/assets/5099a654-2dd6-4956-8175-c930d35ba534" width="50"> 
@@ -64,5 +104,58 @@ Author: <a href="https://github.com/TeamVanced">Vanced Team</a>
 <img align="left" src="https://github.com/user-attachments/assets/7404a4c8-50e4-4118-ab4b-b5327c1ee396" width="50"> 
 <img align="left" src="https://github.com/user-attachments/assets/ebc31e2d-e3f8-4e7d-8a75-3903d7ece1eb" width="50"> 
 <img align="left" src="https://github.com/user-attachments/assets/5cf891d3-fc56-4870-8a55-28355712a0fc" width="50"> 
-<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1c11778f-7cc8-4c3e-a132-2974199fdd38" width="50">
 
+<br><br>
+
+# Shorts action buttons
+
+## Original Outline
+Author: <a href="https://github.com/MondayNitro">MondayNitro</a>
+
+<img align="left" src="https://github.com/user-attachments/assets/63c2b333-7fb2-4f44-9f17-803c6988c1b2" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/360c4d59-936e-4e3f-ad70-ff50565a1d62" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/a371f0ce-7a47-477d-9a62-dc07983f8d8e" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/3026121c-0414-4b75-9f88-3e0e115bd130" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/04cf89dd-be01-420c-ae22-1326116a365f" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/12a31e43-f456-43ee-b2d0-3997639ebe81" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/4f78f37c-7958-42a3-b6da-71a6c9b2a7d2" width="50"> 
+
+<br><br>
+
+## Outline
+Author: <a href="https://github.com/anddea">anddea</a>
+
+<img align="left" src="https://github.com/user-attachments/assets/27cc3e65-970a-4695-ac7c-12c691244674" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/3a679162-ff1e-4668-bec2-91b8c74ef4b4" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/42349ce8-073a-43a1-a00c-19cbb81a8a49" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/de06c003-acc5-46d2-b47b-9e5cfe0d7bab" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/1266c31a-505b-4f81-a25d-984b062e0068" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/e362509c-401a-4493-be01-71ae9550dd09" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/cbb1d51f-50ad-46f4-83c9-aec91af75349" width="50"> 
+
+<br><br>
+
+## Outline Circle
+Author: <a href="https://github.com/anddea">anddea</a>
+
+<img align="left" src="https://github.com/user-attachments/assets/9ff66d34-e60b-4e7d-831d-3064328e5859" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/0e355949-ff73-46fc-b3ea-2618c46e1718" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/932297d9-42f3-44be-ba05-be120d5d5b26" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/f2918941-c613-4cb9-b01f-838d05e81a94" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/5bb6a176-c374-4377-8c62-aa2c91d48ec5" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/dcbaf053-7e04-4955-84cb-9bf3aeb463b9" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/914b7957-3d47-4573-aaf2-84add74dc582" width="50"> 
+
+<br><br>
+
+## Round
+Author: <a href="https://github.com/odkate">odkate</a>, <a href="https://github.com/anddea">anddea</a>
+
+<img align="left" src="https://github.com/user-attachments/assets/d48774d5-7e69-4890-9c27-76895a473dd9" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/cd18fc99-8700-49af-90a6-0e2603198123" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/560372b2-82ee-4adf-9349-4d8e9c1e677d" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/cc57d359-98e7-4f15-8bc1-44ac515e66af" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/527b6592-0623-45f3-ae20-8001ac62f884" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/07f2cfc5-8bb5-4449-b40e-9589b8288808" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/c3c844e5-68cf-4086-9ac2-b67e7156cfcb" width="50"> 
