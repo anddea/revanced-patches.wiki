@@ -17,15 +17,15 @@ Author: <a href="https://github.com/kazimmt">kazimmt</a>
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/64ac275d-be3d-4849-b6a2-033c45984865" width="50"> 
 <b>MMT Blue</b> <br>
-Author: <a href="https://github.com/kazimmt">kazimmt</a>
+Author: <a href="https://github.com/kazimmt">kazimmt</a>, bashinsky
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/0064ca0e-478c-47ad-b898-66ff5544bc7b" width="50"> 
 <b>MMT Green</b> <br>
-Author: <a href="https://github.com/kazimmt">kazimmt</a>
+Author: <a href="https://github.com/kazimmt">kazimmt</a>, bashinsky
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/08492413-2b58-4bf0-b786-4c849ff5f90e" width="50"> 
 <b>MMT Yellow</b> <br>
-Author: <a href="https://github.com/kazimmt">kazimmt</a>
+Author: <a href="https://github.com/kazimmt">kazimmt</a>, bashinsky
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/145a81f5-3af2-4337-b12e-c6ae6186522e" width="50"> 
 <b>Revancify Blue</b> <br>
