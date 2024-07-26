@@ -149,8 +149,8 @@ Author: <a href="https://github.com/anddea">anddea</a>
 
 <br><br>
 
-## Round
-Author: <a href="https://github.com/odkate">odkate</a>, <a href="https://github.com/anddea">anddea</a>
+<h2>Round</h2>
+<p>Author: <a href="https://github.com/odkate">odkate</a>, <a href="https://github.com/anddea">anddea</a></p>
 
 <img align="left" src="https://github.com/user-attachments/assets/d48774d5-7e69-4890-9c27-76895a473dd9" width="50"> 
 <img align="left" src="https://github.com/user-attachments/assets/cd18fc99-8700-49af-90a6-0e2603198123" width="50"> 
