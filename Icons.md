@@ -45,11 +45,6 @@ Author: <a href="https://github.com/decipher3114">decipher</a>, <a href="https:/
 <b>Revancify Red</b> <br>
 Author: <a href="https://github.com/decipher3114">decipher</a>, <a href="https://github.com/Xisrr1">Xisr</a>, <a href="https://github.com/MondayNitro">MondayNitro</a>
 <br><br>
-<img align="left" src="https://github.com/user-attachments/assets/a55e1441-bcb1-4ad5-9a31-a597398ad5ad" width="50"> 
-<img align="left" src="https://github.com/user-attachments/assets/676374fc-8114-4e49-bb15-3b5c69a916c0" width="50"> 
-<b>Revancify Yellow</b> <br>
-Author: <a href="https://github.com/Xisrr1">Xisr</a>
-<br><br>
 <img align="left" src="https://github.com/user-attachments/assets/3922516a-1d5f-4c6a-ad73-ad7acd4dadbc" width="50"> 
 <img align="left" src="https://github.com/user-attachments/assets/3851723f-b1fb-44b1-b324-cdfef9e155ee" width="50"> 
 <b>Vanced Black</b> <br>
@@ -59,6 +54,11 @@ Author: <a href="https://github.com/TeamVanced">Vanced Team</a>
 <img align="left" src="https://github.com/user-attachments/assets/aedd4072-fc7f-472a-9570-26687ce6a2a6" width="50"> 
 <b>Vanced Light</b> <br>
 Author: <a href="https://github.com/TeamVanced">Vanced Team</a>
+<br><br>
+<img align="left" src="https://github.com/user-attachments/assets/a55e1441-bcb1-4ad5-9a31-a597398ad5ad" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/676374fc-8114-4e49-bb15-3b5c69a916c0" width="50"> 
+<b>Xisr Yellow</b> <br>
+Author: <a href="https://github.com/Xisrr1">Xisr</a>
 
 # Overlay buttons
 
