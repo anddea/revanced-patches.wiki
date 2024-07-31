@@ -8,12 +8,12 @@ YouTube (left) and YT Music (right)
 <img align="left" src="https://github.com/user-attachments/assets/594faabe-4588-44f7-ae18-3783ec955992" width="50"> 
 <img align="left" src="https://github.com/user-attachments/assets/9ec7d708-a3f7-4eca-b0b6-e6eb1588b780" width="50"> 
 <b>AFN Blue</b> <br>
-Author: <a href="https://github.com/xafn">xafn</a>, <a href="https://github.com/MondayNitro">MondayNitro</a>
+Author: <a href="https://github.com/xafn">xafn</a>, <a href="https://github.com/MondayNitro">MondayNitro</a>, <a href="https://github.com/hdd45">hdd</a>
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/5544c32d-9c19-4112-bc2c-e5d55227494f" width="50"> 
 <img align="left" src="https://github.com/user-attachments/assets/d1044240-d7aa-4c0b-a789-8a7e68630028" width="50"> 
 <b>AFN Red</b> <br>
-Author: <a href="https://github.com/xafn">xafn</a>, <a href="https://github.com/MondayNitro">MondayNitro</a>
+Author: <a href="https://github.com/xafn">xafn</a>, <a href="https://github.com/MondayNitro">MondayNitro</a>, <a href="https://github.com/hdd45">hdd</a>
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/0867b9ad-30e0-4140-9833-f119dbe48a25" width="50"> 
 <img align="left" src="https://github.com/user-attachments/assets/7d71e1f4-614c-47e7-be96-ccef5cb8d3a2" width="50"> 
