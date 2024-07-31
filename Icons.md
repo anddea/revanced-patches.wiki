@@ -115,17 +115,6 @@ Author: Google, <a href="https://github.com/anddea">anddea</a>
 
 # Shorts action buttons
 
-## Original Outline
-Author: <a href="https://github.com/MondayNitro">MondayNitro</a>
-
-<img src="https://github.com/user-attachments/assets/63c2b333-7fb2-4f44-9f17-803c6988c1b2" width="50"> 
-<img src="https://github.com/user-attachments/assets/360c4d59-936e-4e3f-ad70-ff50565a1d62" width="50"> 
-<img src="https://github.com/user-attachments/assets/a371f0ce-7a47-477d-9a62-dc07983f8d8e" width="50"> 
-<img src="https://github.com/user-attachments/assets/3026121c-0414-4b75-9f88-3e0e115bd130" width="50"> 
-<img src="https://github.com/user-attachments/assets/04cf89dd-be01-420c-ae22-1326116a365f" width="50"> 
-<img src="https://github.com/user-attachments/assets/12a31e43-f456-43ee-b2d0-3997639ebe81" width="50"> 
-<img src="https://github.com/user-attachments/assets/4f78f37c-7958-42a3-b6da-71a6c9b2a7d2" width="50"> 
-
 ## Outline
 Author: <a href="https://github.com/anddea">anddea</a>
 
@@ -158,3 +147,14 @@ Author: <a href="https://github.com/anddea">anddea</a>
 <img src="https://github.com/user-attachments/assets/527b6592-0623-45f3-ae20-8001ac62f884" width="50"> 
 <img src="https://github.com/user-attachments/assets/07f2cfc5-8bb5-4449-b40e-9589b8288808" width="50"> 
 <img src="https://github.com/user-attachments/assets/c3c844e5-68cf-4086-9ac2-b67e7156cfcb" width="50"> 
+
+## YouTube Outline
+Author: <a href="https://github.com/MondayNitro">MondayNitro</a>
+
+<img src="https://github.com/user-attachments/assets/63c2b333-7fb2-4f44-9f17-803c6988c1b2" width="50"> 
+<img src="https://github.com/user-attachments/assets/360c4d59-936e-4e3f-ad70-ff50565a1d62" width="50"> 
+<img src="https://github.com/user-attachments/assets/a371f0ce-7a47-477d-9a62-dc07983f8d8e" width="50"> 
+<img src="https://github.com/user-attachments/assets/3026121c-0414-4b75-9f88-3e0e115bd130" width="50"> 
+<img src="https://github.com/user-attachments/assets/04cf89dd-be01-420c-ae22-1326116a365f" width="50"> 
+<img src="https://github.com/user-attachments/assets/12a31e43-f456-43ee-b2d0-3997639ebe81" width="50"> 
+<img src="https://github.com/user-attachments/assets/4f78f37c-7958-42a3-b6da-71a6c9b2a7d2" width="50"> 
