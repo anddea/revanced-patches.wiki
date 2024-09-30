@@ -30,6 +30,21 @@ Author: <a href="https://github.com/kazimmt">kazimmt</a>, bashinsky
 <b>MMT Green</b> <br>
 Author: <a href="https://github.com/kazimmt">kazimmt</a>, bashinsky
 <br><br>
+<img align="left" src="https://github.com/user-attachments/assets/c2d921a9-888a-4b41-9601-3258ae0010b3" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/a6045d15-18a4-4475-82e4-aa5300abf0ca" width="50"> 
+<b>MMT Orange</b> <br>
+Author: <a href="https://github.com/kazimmt">kazimmt</a>, bashinsky
+<br><br>
+<img align="left" src="https://github.com/user-attachments/assets/d99c59fe-987c-43db-8dd9-186fa68726fb" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/fabf9d34-6437-492f-826c-e0e63f38a018" width="50"> 
+<b>MMT Pink</b> <br>
+Author: <a href="https://github.com/kazimmt">kazimmt</a>, bashinsky
+<br><br>
+<img align="left" src="https://github.com/user-attachments/assets/ea83a754-976b-43d4-a67b-8a49aaa44de9" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/c041318f-2e93-45b5-82e8-cd77a9f7165f" width="50"> 
+<b>MMT Turquoise</b> <br>
+Author: <a href="https://github.com/kazimmt">kazimmt</a>, bashinsky
+<br><br>
 <img align="left" src="https://github.com/user-attachments/assets/08492413-2b58-4bf0-b786-4c849ff5f90e" width="50"> 
 <img align="left" src="https://github.com/user-attachments/assets/5b75fec0-50b3-478c-86c9-a08dbb67bfb4" width="50"> 
 <b>MMT Yellow</b> <br>
