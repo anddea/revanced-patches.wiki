@@ -74,6 +74,10 @@ Author: <a href="https://github.com/TeamVanced">Vanced Team</a>
 <img align="left" src="https://github.com/user-attachments/assets/676374fc-8114-4e49-bb15-3b5c69a916c0" width="50"> 
 <b>Xisr Yellow</b> <br>
 Author: <a href="https://github.com/Xisrr1">Xisr</a>
+<br><br>
+<img align="left" src="https://github.com/user-attachments/assets/4dc710b0-3122-4519-aaaf-e88f254e4219" width="50"> 
+<b>YouTube Black</b> <br>
+Author: unknown, bashinsky
 
 # Overlay buttons
 
