@@ -4,18 +4,16 @@
 
 > [!NOTE]
 > #### YouTube
-> - Bypass image region restrictions: Option to change the alternative domain in the settings
 > - Force player buttons background: Option to change the color and opacity
 > - Force snackbar theme
 > - Overlay buttons: Content descriptions for improved accessibility (for users with visual impairments)
-> - Overlay buttons: Play all button, all content (sort by time, ascending)
 > - Overlay buttons: Second downloader on long tap
 > - Seekbar components: Set Cairo seekbar colors
 > - Shorts: Hide disabled comment button
 > - SponsorBlock: Draggable new segment window
 > - SponsorBlock: New segment window alignment
 > - Start page: Additional Courses / Learning option
-> - Theme: Pale Blue, Green, Orange colors
+> - Theme: Pale Blue, Green, Yellow colors
 > - Translations: Remove unselected languages from UI 
 > - Visual preferences icons: Updated icons and added some new icons
 
@@ -31,7 +29,9 @@
 >   - Vanced Light
 >   - Vanced Dark
 >   - XIsr Yellow
+>   - YouTube Black
 > 
 > - "Don't show again" option for GMSCore battery optimization dialog
+> - Settings: Ability to remove summaries / descriptions of RVX settings
 >
 > In comparison with RVX, some icons have been updated, improved, and cleaned of unnecessary metadata. Additionally, some settings and default options for some patches have been modified.
