@@ -6,8 +6,10 @@
 > #### YouTube
 > - Force player buttons background: Option to change the color and opacity
 > - Force snackbar theme
+> - Navigation bar components: Option to explicitly enable translucent navigation bar
 > - Overlay buttons: Content descriptions for improved accessibility (for users with visual impairments)
 > - Overlay buttons: Second downloader on long tap
+> - Seekbar components: Option to explicitly to enable Cairo seekbar
 > - Seekbar components: Set Cairo seekbar colors
 > - Shorts: Hide disabled comment button
 > - SponsorBlock: Draggable new segment window
@@ -35,3 +37,5 @@
 > - Settings: Ability to remove summaries / descriptions of RVX settings
 >
 > In comparison with RVX, some icons have been updated, improved, and cleaned of unnecessary metadata. Additionally, some settings and default options for some patches have been modified.
+> 
+> Under the hood changes: FeedVideoViewsFilter.java, VisualPreferencesIconsPatch.kt
