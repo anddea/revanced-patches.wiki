@@ -75,6 +75,10 @@ Author: <a href="https://github.com/TeamVanced">Vanced Team</a>
 <b>Xisr Yellow</b> <br>
 Author: <a href="https://github.com/Xisrr1">Xisr</a>
 <br><br>
+<img align="left" src="https://github.com/user-attachments/assets/2a9bd452-de02-45f3-96e1-29bb3e06a3cd" width="50"> 
+<b>Xisr Holiday</b> <br>
+Author: <a href="https://github.com/Xisrr1">Xisr</a>
+<br><br>
 <img align="left" src="https://github.com/user-attachments/assets/4dc710b0-3122-4519-aaaf-e88f254e4219" width="50"> 
 <b>YouTube Black</b> <br>
 Author: unknown, bashinsky
