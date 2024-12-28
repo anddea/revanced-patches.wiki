@@ -38,4 +38,4 @@
 >
 > In comparison with RVX, some icons have been updated, improved, and cleaned of unnecessary metadata. Additionally, some settings and default options for some patches have been modified.
 > 
-> Under the hood changes: FeedVideoViewsFilter.java, VisualPreferencesIconsPatch.kt
+> Under the hood changes: CustomBrandingIconPatch.kt (YouTube), FeedVideoViewsFilter.java, VisualPreferencesIconsPatch.kt
