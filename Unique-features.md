@@ -9,7 +9,7 @@
 > - Navigation bar components: Option to explicitly enable translucent navigation bar and status bar
 > - Overlay buttons: Content descriptions for improved accessibility (for users with visual impairments)
 > - Overlay buttons: Second downloader on long tap
-> - Seekbar components: Option to explicitly to enable Cairo seekbar
+> - Seekbar components: Option to explicitly enable Cairo seekbar
 > - Seekbar components: Set Cairo seekbar colors
 > - Shorts: Hide disabled comment button
 > - SponsorBlock: Draggable new segment window
