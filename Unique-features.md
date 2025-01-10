@@ -8,9 +8,10 @@
 > - Force snackbar theme
 > - Overlay buttons: Content descriptions for improved accessibility (for users with visual impairments)
 > - Overlay buttons: Second downloader on long tap
-> - Seekbar components: Option to explicitly enable Cairo seekbar
-> - Seekbar components: Set Cairo seekbar colors
-> - Shorts: Hide disabled comment button
+> - Seekbar components: Option to explicitly enable gradient (Cairo) seekbar
+> - Seekbar components: Set gradient (Cairo) seekbar colors and bounds
+> - Shorts components: Hide disabled comment button
+> - Shorts components: Speed option in custom actions
 > - SponsorBlock: Draggable new segment window
 > - SponsorBlock: New segment window alignment
 > - Theme: Pale Blue, Green, Yellow colors
@@ -34,6 +35,7 @@
 > 
 > - "Don't show again" option for GMSCore battery optimization dialog
 > - Settings: Ability to remove summaries / descriptions of RVX settings
+> - Settings: Allow to export API key for `Return YouTube Username` (Caution: Do not share with others)
 >
 > In comparison with RVX, some icons have been updated, improved, and cleaned of unnecessary metadata. Additionally, some settings and default options for some patches have been modified.
 > 
