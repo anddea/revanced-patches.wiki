@@ -15,7 +15,6 @@
 > - SponsorBlock: Draggable new segment window
 > - SponsorBlock: New segment window alignment
 > - Theme: Pale Blue, Green, Yellow colors
-> - Translations: Remove unselected languages from UI 
 > - Visual preferences icons: Updated icons and added some new icons
 
 > [!IMPORTANT]
