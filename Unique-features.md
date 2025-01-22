@@ -5,7 +5,6 @@
 > [!NOTE]
 > #### YouTube
 > - Force player buttons background: Option to change the color and opacity
-> - Force snackbar theme
 > - Overlay buttons: Content descriptions for improved accessibility (for users with visual impairments)
 > - Overlay buttons: Second downloader on long tap
 > - Seekbar components: Option to explicitly enable gradient (Cairo) seekbar
