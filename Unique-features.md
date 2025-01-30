@@ -28,7 +28,8 @@
 >   - Squid Game
 >   - Vanced Light
 >   - Vanced Dark
->   - XIsr Yellow
+>   - Xisr Special
+>   - Xisr Yellow
 >   - YouTube Black
 > 
 > - "Don't show again" option for GMSCore battery optimization dialog
