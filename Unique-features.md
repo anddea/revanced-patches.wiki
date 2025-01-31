@@ -7,8 +7,8 @@
 > - Force player buttons background: Option to change the color and opacity
 > - Overlay buttons: Content descriptions for improved accessibility (for users with visual impairments)
 > - Overlay buttons: Second downloader on long tap
-> - Seekbar components: Option to explicitly enable gradient (Cairo) seekbar
-> - Seekbar components: Set gradient seekbar and bounds
+> - Seekbar components: A color indicator and a color picker 
+> - Seekbar components: Set gradient seekbar bounds
 > - Shorts components: Hide disabled comment button
 > - Shorts components: Speed option in custom actions
 > - SponsorBlock: Draggable new segment window
