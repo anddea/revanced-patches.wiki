@@ -11,6 +11,7 @@
 > - Seekbar components: Set gradient seekbar bounds
 > - Shorts components: Hide disabled comment button
 > - Shorts components: Speed option in custom actions
+> - SponsorBlock: Display skip segment button when player controls are shown
 > - SponsorBlock: Draggable new segment window
 > - SponsorBlock: New segment window alignment
 > - Theme: Pale Blue, Green, Yellow colors
