@@ -11,9 +11,9 @@
 > - Seekbar components: Set gradient seekbar bounds
 > - Shorts components: Hide disabled comment button
 > - Shorts components: Speed option in custom actions
-> - SponsorBlock: Display skip segment button when player controls are shown
 > - SponsorBlock: Draggable new segment window
 > - SponsorBlock: New segment window alignment
+> - Swipe controls: Horizontal swipe for playback speed control 
 > - Theme: Pale Blue, Green, Yellow colors
 > - Visual preferences icons: Updated icons and added some new icons
 
@@ -38,5 +38,3 @@
 > - Settings: Allow to export API key for `Return YouTube Username` (Caution: Do not share with others)
 >
 > In comparison with RVX, some icons have been updated, improved, and cleaned of unnecessary metadata. Additionally, some settings and default options for some patches have been modified.
-> 
-> Under the hood changes: CustomBrandingIconPatch.kt (YouTube), FeedVideoViewsFilter.java, VisualPreferencesIconsPatch.kt
