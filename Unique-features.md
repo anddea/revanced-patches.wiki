@@ -13,7 +13,7 @@
 > - Shorts components: Speed option in custom actions
 > - SponsorBlock: Draggable new segment window
 > - SponsorBlock: New segment window alignment
-> - Swipe controls: Horizontal swipe for playback speed control 
+> - Swipe controls: Horizontal swipe for playback speed control (bottom half of the sceenn) and video seeking (top half)
 > - Theme: Pale Blue, Green, Yellow colors
 > - Visual preferences icons: Updated icons and added some new icons
 
