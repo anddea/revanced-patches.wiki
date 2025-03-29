@@ -10,7 +10,6 @@
 > - Seekbar components: A color indicator and a color picker 
 > - Seekbar components: Set gradient seekbar bounds
 > - Shorts components: Hide disabled comment button
-> - Shorts components: Speed option in custom actions
 > - SponsorBlock: Draggable new segment window
 > - SponsorBlock: New segment window alignment
 > - Swipe controls: Horizontal swipe for playback speed control (bottom half of the screen) and video seeking (top half)
@@ -38,3 +37,9 @@
 > - Settings: Allow to export API key for `Return YouTube Username` (Caution: Do not share with others)
 >
 > In comparison with RVX, some icons have been updated, improved, and cleaned of unnecessary metadata. Additionally, some settings and default options for some patches have been modified.
+
+> [!TIP]
+> #### Spotify
+> - Patches from ReVanced
+> - Custom branding name
+> - Remove Create tab from bottom navigation bar
