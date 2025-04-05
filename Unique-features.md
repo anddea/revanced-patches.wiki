@@ -7,6 +7,7 @@
 > - Force player buttons background: Option to change the color and opacity
 > - Overlay buttons: Content descriptions for improved accessibility (for users with visual impairments)
 > - Overlay buttons: Second downloader on long tap
+> - Overlay buttons: Summarize videos with Gemini
 > - Seekbar components: A color indicator and a color picker 
 > - Seekbar components: Set gradient seekbar bounds
 > - Shorts components: Hide disabled comment button
