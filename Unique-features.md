@@ -44,3 +44,4 @@
 > - Patches from ReVanced
 > - Custom branding name
 > - Remove Create tab from bottom navigation bar
+> - Sanitize sharing links
