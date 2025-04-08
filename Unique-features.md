@@ -1,4 +1,4 @@
-[RVX](https://github.com/inotia00/revanced-patches/) includes additional features beyond the original [ReVanced](https://github.com/revanced/revanced-patches), and this project further enhances RVX with even more features. Previously, this project introduced some features that have since been adopted and moved to the projects mentioned above. Keep in mind that enabling more features (except for compile-time patches) can reduce the performance of the patched app.
+[RVX](https://github.com/inotia00/revanced-patches/) includes additional features beyond the original [ReVanced](https://github.com/revanced/revanced-patches), and this project further enhances RVX with even more features. Previously, this project introduced some features that have since been adopted and moved to the projects mentioned above. Keep in mind that enabling more features can reduce the performance of the patched app.
 
 ### Unique features:
 
