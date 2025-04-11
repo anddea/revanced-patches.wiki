@@ -83,6 +83,10 @@ Author: <a href="https://github.com/Xisrr1">Xisr</a>
 <b>Xisr Holiday</b> <br>
 Author: <a href="https://github.com/Xisrr1">Xisr</a>
 <br><br>
+<img align="left" src="https://github.com/user-attachments/assets/3705bd5b-d922-419b-b9d8-d9da596ee628" width="50"> 
+<b>Xisr Special</b> <br>
+Author: <a href="https://github.com/Xisrr1">Xisr</a>
+<br><br>
 <img align="left" src="https://github.com/user-attachments/assets/4dc710b0-3122-4519-aaaf-e88f254e4219" width="50"> 
 <b>YouTube Black</b> <br>
 Author: unknown, bashinsky
@@ -175,7 +179,7 @@ Author: <a href="https://github.com/anddea">anddea</a>
 <img src="https://github.com/user-attachments/assets/07f2cfc5-8bb5-4449-b40e-9589b8288808" width="50"> 
 <img src="https://github.com/user-attachments/assets/c3c844e5-68cf-4086-9ac2-b67e7156cfcb" width="50"> 
 
-## YouTube Outline
+## YouTube Outline / Cairo
 Author: <a href="https://github.com/MondayNitro">MondayNitro</a>
 
 <img src="https://github.com/user-attachments/assets/63c2b333-7fb2-4f44-9f17-803c6988c1b2" width="50"> 
@@ -185,3 +189,4 @@ Author: <a href="https://github.com/MondayNitro">MondayNitro</a>
 <img src="https://github.com/user-attachments/assets/04cf89dd-be01-420c-ae22-1326116a365f" width="50"> 
 <img src="https://github.com/user-attachments/assets/12a31e43-f456-43ee-b2d0-3997639ebe81" width="50"> 
 <img src="https://github.com/user-attachments/assets/4f78f37c-7958-42a3-b6da-71a6c9b2a7d2" width="50"> 
+<img src="https://github.com/user-attachments/assets/cbccc3eb-f5b6-49c3-ab0a-1ec153ee08f4" width="50"> 
