@@ -44,5 +44,6 @@
 > #### Spotify
 > - Patches from ReVanced
 > - Custom branding name
+> - Lyrics search
 > - Remove Create tab from bottom navigation bar
 > - Sanitize sharing links
