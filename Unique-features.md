@@ -7,7 +7,7 @@
 > - Force player buttons background: Option to change the color and opacity
 > - Overlay buttons: Content descriptions for improved accessibility (for users with visual impairments)
 > - Overlay buttons: Second downloader on long tap
-> - Overlay buttons: Summarize and transcribe videos with Gemini
+> - Overlay buttons: Summarize and transcribe videos with Gemini, transcribe videos with Yandex (faster and more reliable than Gemini)
 > - Seekbar components: A color indicator and a color picker 
 > - Seekbar components: Set gradient seekbar bounds
 > - Shorts custom actions: Summarize videos with Gemini
