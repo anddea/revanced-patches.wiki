@@ -10,6 +10,7 @@
 > - Overlay buttons: Summarize and transcribe videos with Gemini, transcribe videos with Yandex (faster and more reliable than Gemini)
 > - Seekbar components: A color indicator and a color picker 
 > - Seekbar components: Set gradient seekbar bounds
+> - Settings: Clickable categories in search results, categories show full path, more preferences are indexed
 > - Shorts custom actions: Summarize videos with Gemini
 > - Shorts components: Hide disabled comment button
 > - SponsorBlock: Draggable new segment window
