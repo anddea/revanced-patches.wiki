@@ -46,4 +46,4 @@
 > - Custom branding name
 > - Lyrics search
 > - Remove Create tab from bottom navigation bar
-> - Sanitize sharing links
+> - Sanitize sharing links (manual selection of parameters to remove from URL)
