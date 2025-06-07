@@ -51,7 +51,7 @@
 > - Patches from ReVanced
 > - Custom branding name
 > - Lyrics search
-> - Remove Create tab from bottom navigation bar
+> - ~Remove Create tab from bottom navigation bar~ [Replaced with ReVanced implementation (Hide Create button) for consistency and future maintainability]
 > - Sanitize sharing links (manual selection of parameters to remove from URL)
 
 <details><summary>Diff</summary>
