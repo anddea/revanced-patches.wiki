@@ -9,20 +9,20 @@
 > - Overlay buttons: Second downloader on long tap
 > - Overlay buttons: Summarize and transcribe videos with Gemini, transcribe videos with Yandex (faster and more reliable than Gemini)
 > - Overlay buttons: Whitelist lists are importable and exportable
-> - Seekbar components: A color indicator and a color picker 
 > - Seekbar components: Set gradient seekbar bounds
+> - Settings: Categories in search results show full path
 > - Settings: Clickable categories in search results
-> - Settings: Categories show full path
+> - Settings: Color picker for search results highlighting
+> - Settings: Color picker shows original and current colors boxes
+> - Settings: Friendly Search UX and bigger history
 > - Settings: More preferences are indexed
-> - Settings: Search results highlighting
-> - Settings: Search history
-> - Shorts custom actions: Summarize videos with Gemini
 > - Shorts components: Hide disabled comment button
+> - Shorts custom actions: Summarize videos with Gemini
 > - SponsorBlock: Draggable new segment window
 > - SponsorBlock: New segment window alignment
-> - Swipe controls: Horizontal swipe for playback speed control (bottom half of the screen) and video seeking (top half)
+> - Swipe controls: Horizontal swipe for playback speed control and video seeking
 > - Theme: Pale Blue, Green, Yellow colors
-> - Visual preferences icons: Updated icons and added some new icons
+> - Visual preferences icons: Updated and new icons
 
 > [!IMPORTANT]
 > #### YT & YTM
@@ -53,90 +53,3 @@
 > - Lyrics search
 > - ~Remove Create tab from bottom navigation bar~ [Replaced with ReVanced implementation (Hide Create button) for consistency and future maintainability]
 > - Sanitize sharing links (manual selection of parameters to remove from URL)
-
-<details><summary>Diff</summary>
-
-.*,
-
-FOLDERS
-build,
-resources,
-spotify,
-xml_tools,
-
-FILES
-*.iml,
-*.json,
-*.md,
-*.properties,
-AboutGeminiPreference.java,
-AndroidManifest.xml,
-BaseGestureController.kt,
-BaseSettings.java,
-build.gradle.kts,
-BytecodeUtils.kt,
-CairoFragmentPatch.kt,
-CategoryType.kt,
-ClassicSwipeController.kt,
-ClickablePreferenceCategory.java,
-ColorPreference.java,
-CustomActionsPatch.java,
-CustomBrandingIconPatch.kt,
-CustomBrandingNamePatch.kt,
-CustomColorPickerView.java,
-ExternalDownload.java,
-ExternalDownloaderVideoLongPressPreference.java,
-FeedVideoViewsFilter.java,
-Fingerprints.kt,
-FlyoutMenuComponentsPatch.kt,
-GeminiManager.java,
-GeminiSummarize.java,
-GeminiUtils.java,
-GmsCoreSupport.java,
-GmsCoreSupportPatch.kt,
-gradle-wrapper.jar,
-gradlew,
-LayoutComponentsPatch.kt,
-libs.versions.toml,
-NewSegmentLayout.java,
-OverlayButtonsPatch.kt,
-patches.api,
-PatchList.kt,
-PlaybackSpeedPatch.java,
-PlayerButtonBackgroundPatch.kt,
-PlayerControlsPatch.java,
-PressToSwipeController.kt,
-proguard-rules.pro,
-ResourceUtils.kt,
-ReturnYouTubeUsernamePatch.kt,
-ReVancedPreferenceFragment.java,
-SeekbarColorPatch.java,
-SeekbarComponentsPatch.kt,
-SegmentCategoryListPreference.java,
-SegmentPlaybackController.java,
-settings.gradle.kts,
-Settings.java,
-SettingsPatch.kt,
-ShortsButtonFilter.java,
-SpeedDialog.java,
-SponsorBlockPatch.kt,
-SubtitleOverlay.java,
-SwipeControlsConfigurationProvider.kt,
-SwipeControlsOverlay.kt,
-SwipeControlsOverlayLayout.kt,
-SwipeControlsPatch.java,
-SwipeControlsPatch.kt,
-SwipeZonesController.kt,
-ThemePatch.kt,
-ThemeUtils.java,
-Utils.java,
-VideoInformation.java,
-VideoQualitySettingsActivity.java,
-VideoUtils.java,
-VisualPreferencesIconsPatch.kt,
-VolumeAndBrightnessScroller.kt,
-Whitelist.java,
-Whitelists.java,
-YandexVotUtils.java.
-
-</details>
