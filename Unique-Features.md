@@ -28,7 +28,7 @@
 > [!IMPORTANT]
 > #### YT & YTM
 > - **"Don't show again"** _option for GMSCore battery optimization dialog + setting in_ `RVX > Misc`
-> - Icons
+> - [Icons](https://github.com/anddea/revanced-patches/wiki/Icons)
 >   - _`MMT Blue`_
 >   - _`MMT Green`_
 >   - _`MMT Orange`_
