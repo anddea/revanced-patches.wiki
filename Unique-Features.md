@@ -51,7 +51,7 @@
 > #### Spotify
 > - Patches from ReVanced
 > - Custom branding name
-> - **`Custom theme`**: _Options to apply accent color to the launcher icon and to enable secondary background custom color _
+> - **`Custom theme`**: _Patch options to apply accent color to the launcher icon and to enable secondary background custom color_
 > - **`Lyrics search`** _to search for lyrics of current song on Google and view explanation & history of a song from SongTell_
 > - **`Sanitize sharing links`**: _Patch option to remove parameters from URL, with more parameters removed by default:_
 >   - _`context` - context where the URL was copied from: album, playlist_
