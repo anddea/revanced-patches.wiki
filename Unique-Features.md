@@ -4,51 +4,59 @@
 
 > [!NOTE]
 > #### YouTube
-> - Force player buttons background: Option to change the color and opacity
-> - Overlay buttons: Content descriptions for improved accessibility (for users with visual impairments)
-> - Overlay buttons: Second downloader on long tap
-> - Overlay buttons: Summarize and transcribe videos with Gemini, transcribe videos with Yandex (faster and more reliable than Gemini)
-> - Overlay buttons: Whitelist lists are importable and exportable
-> - Seekbar components: Set gradient seekbar bounds
-> - Settings: Clickable categories in search results
-> - Settings: Color picker for search results highlighting
-> - Settings: Color picker shows original and current colors preview
-> - Settings: More preferences are indexed for search
-> - Settings: Search (see [this](https://github.com/inotia00/ReVanced_Extended/issues/2976#issuecomment-3068806141))
-> - Shorts components: Hide disabled comment button
-> - Shorts custom actions: Summarize videos with Gemini
-> - SponsorBlock: Draggable new segment window
-> - SponsorBlock: New segment window alignment
-> - Swipe controls: Horizontal swipe for playback speed control and video seeking
-> - Theme: Pale Blue, Green, Yellow colors
-> - Visual preferences icons: Updated and new icons
+> - **`Force player buttons background`**: _Patch option to change the color and opacity_
+> - **`Hide feed components`**: _Setting to hide "Most relevant" shelf in subscriptions feed_
+> - **`Hide player buttons`**: _Setting to hide player control buttons background_
+> - **`Overlay buttons`**: _Content descriptions for improved accessibility (for users with visual impairments)_
+> - **`Overlay buttons`**: _Second downloader on long tap_
+> - **`Overlay buttons`**: _Summarize and transcribe videos with Gemini, transcribe videos with Yandex (faster and more reliable than Gemini)_
+> - **`Overlay buttons`**: _Whitelist lists are importable and exportable_
+> - **`Seekbar components`**: _Settings to set gradient seekbar bounds_
+> - **`Settings`**: _Clickable categories in search results_
+> - **`Settings`**: _Color picker for search results highlighting_
+> - **`Settings`**: _Color picker shows original and current colors preview_
+> - **`Settings`**: _More preferences are indexed for search_
+> - **`Settings`**: _Search (see [this](https://github.com/inotia00/ReVanced_Extended/issues/2976#issuecomment-3068806141))_
+> - **`Shorts components`**: _Setting to hide disabled comments button_
+> - **`Shorts custom actions`**: _Summarize videos with Gemini_
+> - **`SponsorBlock`**: _Draggable new segment window_
+> - **`SponsorBlock`**: _Patch option for new segment window alignment_
+> - **`Swipe controls`**: _Settings for horizontal swipe for playback speed control and video seeking_
+> - **`Theme`**: _`Pale Blue`, `Pale Green`, `Pale Yellow` colors_
+> - **`Visual preferences icons`**: _Updated and new icons_
 
 > [!IMPORTANT]
 > #### YT & YTM
+> - **"Don't show again"** _option for GMSCore battery optimization dialog + setting in_ `RVX > Misc`
 > - Icons
->   - MMT Blue
->   - MMT Green
->   - MMT Orange
->   - MMT Pink
->   - MMT Turquoise
->   - MMT Yellow
->   - Squid Game
->   - Vanced Light
->   - Vanced Dark
->   - Xisr Special
->   - Xisr Yellow
->   - YouTube Black
-> 
-> - "Don't show again" option for GMSCore battery optimization dialog
-> - Settings: Ability to remove summaries / descriptions of RVX settings
-> - Settings: Allow to export API key for `Return YouTube Username` (Caution: Do not share with others)
->
-> In comparison with RVX, some icons have been updated, improved, and cleaned of unnecessary metadata. Additionally, some settings and default options for some patches have been modified.
+>   - _`MMT Blue`_
+>   - _`MMT Green`_
+>   - _`MMT Orange`_
+>   - _`MMT Pink`_
+>   - _`MMT Turquoise`_
+>   - _`MMT Yellow`_
+>   - _`Squid Game`_
+>   - _`Vanced Light`_
+>   - _`Vanced Dark`_
+>   - _`Xisr Special`_
+>   - _`Xisr Yellow`_
+>   - _`YouTube Black`_
+> - **`Settings`**: _Patch option to remove summaries / descriptions of RVX settings_
+> - **`Settings`**: _Ability to export API keys (e.g. for `Return YouTube Username`)_
+
+> [!CAUTION]
+> _Do not share API keys with others_
 
 > [!TIP]
 > #### Spotify
 > - Patches from ReVanced
 > - Custom branding name
-> - Lyrics search
-> - ~Remove Create tab from bottom navigation bar~ [Replaced with ReVanced implementation (Hide Create button) for consistency and future maintainability]
-> - Sanitize sharing links (manual selection of parameters to remove from URL)
+> - **`Custom theme`**: _Options to apply accent color to the launcher icon and to enable secondary background custom color _
+> - **`Lyrics search`** _to search for lyrics of current song on Google and view explanation & history of a song from SongTell_
+> - **`Sanitize sharing links`**: _Patch option to remove parameters from URL, with more parameters removed by default:_
+>   - _`context` - context where the URL was copied from: album, playlist_
+>   - _`pi` - playlist sharing identifier_
+>   - _`si` - sharing identifier_
+>   - _`utm_source` - traffic source_
+
+> _In comparison with RVX, some icons have been updated, improved, and cleaned of unnecessary metadata. Additionally, some settings and default options for some patches have been modified._
