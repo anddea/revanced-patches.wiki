@@ -59,8 +59,4 @@
 >   - _`si` - sharing identifier_
 >   - _`utm_source` - traffic source_
 
-> _In comparison with RVX, some icons have been updated, improved, and cleaned of unnecessary metadata. Additionally, some settings and default options for some patches have been modified._ \
-> \
-> % of identical and different files: \
-> Identical: 74.67% \
-> Different: 25.33%
+> _In comparison with RVX, some icons have been updated, improved, and cleaned of unnecessary metadata. Additionally, some settings and default options for some patches have been modified._
