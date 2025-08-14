@@ -4,6 +4,7 @@
 
 > [!NOTE]
 > #### YouTube
+> - **`Disable forced auto audio tracks`**: _Disabled the A/B feature flag that forces localized audio_
 > - **`Force player buttons background`**: _Patch option to change the color and opacity_
 > - **`Hide feed components`**: _Setting to hide "Most relevant" shelf in subscriptions feed_
 > - **`Hide player buttons`**: _Setting to hide player control buttons background_
@@ -17,11 +18,13 @@
 > - **`Settings`**: _Color picker shows original and current colors preview_
 > - **`Settings`**: _More preferences are indexed for search_
 > - **`Settings`**: _Search (see [this](https://github.com/inotia00/ReVanced_Extended/issues/2976#issuecomment-3068806141))_
+> - **`Shorts components`**: _Setting to hide comments panel_
 > - **`Shorts components`**: _Setting to hide disabled comments button_
 > - **`Shorts custom actions`**: _Summarize videos with Gemini_
 > - **`SponsorBlock`**: _Draggable new segment window_
 > - **`SponsorBlock`**: _Patch option for new segment window alignment_
 > - **`Swipe controls`**: _Settings for horizontal swipe for playback speed control and video seeking_
+> - **`Swipe controls`**: _Settings to adjust swipe distance for sensitivity control of brightness, volume, speed and seek swipe gestures_
 > - **`Theme`**: _`Pale Blue`, `Pale Green`, `Pale Yellow` colors_
 > - **`Visual preferences icons`**: _Updated and new icons_
 
@@ -50,7 +53,7 @@
 > [!TIP]
 > #### Spotify
 > - Patches from ReVanced
-> - Custom branding name
+> - **`Custom branding name`**
 > - **`Custom theme`**: _Patch options to apply accent color to the launcher icon and to enable secondary background custom color_
 > - **`Lyrics search`** _to search for lyrics of current song on Google and view explanation & history of a song from SongTell_
 > - **`Sanitize sharing links`**: _Patch option to remove parameters from URL, with more parameters removed by default:_
