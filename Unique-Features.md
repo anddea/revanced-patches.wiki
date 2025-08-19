@@ -4,10 +4,9 @@
 
 > [!NOTE]
 > #### YouTube
-> - **`Disable forced auto audio tracks`**: _Disabled the A/B feature flag that forces localized audio_
 > - **`Force player buttons background`**: _Patch option to change the color and opacity_
 > - **`Hide action buttons`**: _Setting to hide "Hype" button_
-> - **`Hide feed components`**: _Setting to hide "Most relevant" shelf in subscriptions feed_
+> - **`Hide action buttons`**: _Setting to hide "Promote" button_
 > - **`Hide player buttons`**: _Setting to hide player control buttons background_
 > - **`Overlay buttons`**: _Content descriptions for improved accessibility (for users with visual impairments)_
 > - **`Overlay buttons`**: _Second downloader on long tap_
