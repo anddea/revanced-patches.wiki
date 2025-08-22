@@ -5,7 +5,6 @@
 > [!NOTE]
 > #### YouTube
 > - **`Force player buttons background`**: _Patch option to change the color and opacity_
-> - **`Hide action buttons`**: _Setting to hide "Hype" button_
 > - **`Hide action buttons`**: _Setting to hide "Promote" button_
 > - **`Hide player buttons`**: _Setting to hide player control buttons background_
 > - **`Overlay buttons`**: _Content descriptions for improved accessibility (for users with visual impairments)_
