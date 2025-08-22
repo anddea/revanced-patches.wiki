@@ -1,5 +1,7 @@
 Welcome to the RVX wiki!
 
+[RVX Docs](https://github.com/inotia00/revanced-documentation#readme)
+
 [Unique features](https://github.com/anddea/revanced-patches/wiki/Unique-features) of this project in comparison with RV and RVX
 
 [Source](https://github.com/anddea/revanced-patches/wiki/Sources) to use anddea patches in any patching tool.
