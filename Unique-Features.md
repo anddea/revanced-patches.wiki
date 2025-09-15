@@ -4,6 +4,7 @@
 
 > [!NOTE]
 > #### YouTube
+> - **`Description components`**: _Setting to hide Hype points_
 > - **`Force player buttons background`**: _Patch option to change the color and opacity_
 > - **`Hide action buttons`**: _Setting to hide "Promote" button_
 > - **`Hide player buttons`**: _Setting to hide player control buttons background_
@@ -51,7 +52,7 @@
 
 > [!TIP]
 > #### Spotify
-> - Patches from ReVanced
+> - [Patches from ReVanced](https://revanced.app/patches?pkg=com.spotify.music)
 > - **`Custom branding name`**
 > - **`Custom theme`**: _Patch options to apply accent color to the launcher icon and to enable secondary background custom color_
 > - **`Lyrics search`** _to search for lyrics of current song on Google and view explanation & history of a song from SongTell_
@@ -60,5 +61,6 @@
 >   - _`pi` - playlist sharing identifier_
 >   - _`si` - sharing identifier_
 >   - _`utm_source` - traffic source_
+> - **`Unlock Premium`**: _Track skipping unlocked_
 
 > _In comparison with RVX, some icons have been updated, improved, and cleaned of unnecessary metadata. Additionally, some settings and default options for some patches have been modified._
