@@ -5,6 +5,7 @@
 > [!NOTE]
 > #### YouTube
 > - **`Description components`**: _Setting to hide Hype points_
+> - **`Feed components`**: _Setting to hide subscriptions section header (Visit community & Visit channel)_ 
 > - **`Force player buttons background`**: _Patch option to change the color and opacity_
 > - **`Hide action buttons`**: _Setting to hide "Promote" button_
 > - **`Hide player buttons`**: _Setting to hide player control buttons background_
