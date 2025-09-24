@@ -14,11 +14,6 @@
 > - **`Overlay buttons`**: _Summarize and transcribe videos with Gemini, transcribe videos with Yandex (faster and more reliable than Gemini)_
 > - **`Overlay buttons`**: _Whitelist lists are importable and exportable_
 > - **`Seekbar components`**: _Settings to set gradient seekbar bounds_
-> - **`Settings`**: _Clickable categories in search results_
-> - **`Settings`**: _Color picker for search results highlighting_
-> - **`Settings`**: _Color picker shows original and current colors preview_
-> - **`Settings`**: _More preferences are indexed for search_
-> - **`Settings`**: _Search (see [this](https://github.com/inotia00/ReVanced_Extended/issues/2976#issuecomment-3068806141))_
 > - **`Shorts components`**: _Setting to hide comments panel_
 > - **`Shorts components`**: _Setting to hide disabled comments button_
 > - **`Shorts custom actions`**: _Summarize videos with Gemini_
