@@ -52,11 +52,11 @@
 > - **`Custom branding name`**
 > - **`Custom theme`**: _Patch options to apply accent color to the launcher icon and to enable secondary background custom color_
 > - **`Lyrics search`** _to search for lyrics of current song on Google and view explanation & history of a song from SongTell_
-> - **`Sanitize sharing links`**: _Patch option to remove parameters from URL, with more parameters removed by default:_
->   - _`context` - context where the URL was copied from: album, playlist_
->   - _`pi` - playlist sharing identifier_
->   - _`si` - sharing identifier_
->   - _`utm_source` - traffic source_
+> - **`Sanitize sharing links`**: _A different implementation (works on newer Spotify versions)_
 > - **`Unlock Premium`**: _Track skipping unlocked_
+
+> [!WARNING]
+> #### NetWall
+> - **`Unlock Premium`**
 
 > _In comparison with RVX, some icons have been updated, improved, and cleaned of unnecessary metadata. Additionally, some settings and default options for some patches have been modified._
