@@ -74,17 +74,29 @@ Author: <a href="https://github.com/TeamVanced">Vanced Team</a>
 <b>Vanced Light</b> <br>
 Author: <a href="https://github.com/TeamVanced">Vanced Team</a>
 <br><br>
-<img align="left" src="https://github.com/user-attachments/assets/a55e1441-bcb1-4ad5-9a31-a597398ad5ad" width="50"> 
-<img align="left" src="https://github.com/user-attachments/assets/676374fc-8114-4e49-bb15-3b5c69a916c0" width="50"> 
-<b>Xisr Yellow</b> <br>
+<img align="left" src="https://github.com/user-attachments/assets/ab3c6a5d-fa98-4ada-81dc-a724fd456891" width="50"> 
+<b>Xisr Aurora</b> <br>
 Author: <a href="https://github.com/Xisrr1">Xisr</a>
 <br><br>
-<img align="left" src="https://github.com/user-attachments/assets/2a9bd452-de02-45f3-96e1-29bb3e06a3cd" width="50"> 
-<b>Xisr Holiday</b> <br>
+<img align="left" src="https://github.com/user-attachments/assets/3a4f552c-dfa6-4a0d-b723-bcbf047c2c5f" width="50"> 
+<b>Xisr Evergreen</b> <br>
 Author: <a href="https://github.com/Xisrr1">Xisr</a>
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/3705bd5b-d922-419b-b9d8-d9da596ee628" width="50"> 
 <b>Xisr Special</b> <br>
+Author: <a href="https://github.com/Xisrr1">Xisr</a>
+<br><br>
+<img align="left" src="https://github.com/user-attachments/assets/87641626-3d50-4421-aae4-105ace2c11dc" width="50"> 
+<b>Xisr White</b> <br>
+Author: <a href="https://github.com/Xisrr1">Xisr</a>
+<br><br>
+<img align="left" src="https://github.com/user-attachments/assets/2a9bd452-de02-45f3-96e1-29bb3e06a3cd" width="50"> 
+<b>Xisr Winter</b> <br>
+Author: <a href="https://github.com/Xisrr1">Xisr</a>
+<br><br>
+<img align="left" src="https://github.com/user-attachments/assets/a55e1441-bcb1-4ad5-9a31-a597398ad5ad" width="50"> 
+<img align="left" src="https://github.com/user-attachments/assets/676374fc-8114-4e49-bb15-3b5c69a916c0" width="50"> 
+<b>Xisr Yellow</b> <br>
 Author: <a href="https://github.com/Xisrr1">Xisr</a>
 <br><br>
 <img align="left" src="https://github.com/user-attachments/assets/4dc710b0-3122-4519-aaaf-e88f254e4219" width="50"> 
