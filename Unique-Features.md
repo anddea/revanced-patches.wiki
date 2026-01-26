@@ -15,7 +15,6 @@
 > - **`Overlay buttons`**: _Whitelist lists are importable and exportable_
 > - **`Seekbar components`**: _Settings to set gradient seekbar bounds_
 > - **`Shorts components`**: _Setting to hide comments panel_
-> - **`Shorts components`**: _Setting to hide disabled comments button_
 > - **`Shorts custom actions`**: _Summarize videos with Gemini_
 > - **`SponsorBlock`**: _Draggable new segment window_
 > - **`SponsorBlock`**: _Patch option for new segment window alignment_
