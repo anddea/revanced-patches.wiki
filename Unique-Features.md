@@ -2,6 +2,8 @@
 
 ### Unique features:
 
+> - **`Translations`**: _A setting that redirects to the translation web app_
+
 > [!NOTE]
 > #### YouTube
 > - **`Description components`**: _Setting to hide Hype points_
