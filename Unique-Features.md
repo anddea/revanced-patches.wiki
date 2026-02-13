@@ -24,6 +24,7 @@
 > - **`Swipe controls`**: _Settings to adjust swipe distance for sensitivity control of brightness, volume, speed and seek swipe gestures_
 > - **`Theme`**: _`Pale Blue`, `Pale Green`, `Pale Yellow` colors_
 > - **`Visual preferences icons`**: _Updated and new icons_
+> - **`Voice Over Translation`**: _Yandex voice-over translation_ (by [Jav1x](https://github.com/Jav1x))
 
 > [!IMPORTANT]
 > #### YT & YTM
