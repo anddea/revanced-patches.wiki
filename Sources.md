@@ -1,4 +1,4 @@
-To patch with Morphe Manager, add this source bundle link (click the folder icon button, then the plus button to add the remote source):
+To patch with Morphe Manager or URV Manager, add this source bundle link (click the folder icon button, then the plus button to add the remote source):
 
 Dev branch
 ```
