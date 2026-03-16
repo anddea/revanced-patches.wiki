@@ -16,6 +16,8 @@ Welcome to the Wiki!
 
 [Logs](https://github.com/anddea/revanced-patches/wiki/Logs) guide to gather logs.
 
+[Credits](https://github.com/anddea/revanced-patches/wiki/Credits)
+
 ---
 
 [RVX Docs](https://github.com/inotia00/revanced-documentation#readme)
