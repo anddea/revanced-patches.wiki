@@ -4,7 +4,7 @@
 > If your project relates to this one in any way, please [reach out](https://github.com/anddea/revanced-patches/issues) so we can add it to the list.
 
 > [!IMPORTANT]
-> Special thanks to [Francesco](https://github.com/Francesco146) and [Rufusin](https://github.com/rufusin) for helping maintain this project, Xisr and members of 4PDA for their support and community management.
+> Special thanks to [Francesco](https://github.com/Francesco146) and [Rufusin](https://github.com/rufusin) for helping maintain this project, [Xisr](https://github.com/Xisrr1) and members of 4PDA for their support and community management.
 
 These projects may or may not exchange features with one another. For more details, check their **credits** / **contributors** lists. There are people behind the code - not organizations or projects.
 
