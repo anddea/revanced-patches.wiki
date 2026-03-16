@@ -109,7 +109,7 @@ Author: unknown, bashinsky
 Author: Google, <a href="https://github.com/inotia00">inotia00</a>, <a href="https://github.com/anddea">anddea</a>
 
 <img src="https://github.com/user-attachments/assets/71b0ccd9-6f9f-48aa-a751-ae21a5ed1e8e" width="50"> 
-<img src="https://github.com/user-attachments/assets/2c17a4d8-3be8-475e-b3f8-9fa72ee0126c" width="50"> 
+<img src="https://github.com/user-attachments/assets/3f0c220e-52e8-44f4-8956-f79bfe9856ca" width="50"> 
 <img src="https://github.com/user-attachments/assets/36f2c3e2-a75d-4ad1-9095-685abc9c7c66" width="50"> 
 <img src="https://github.com/user-attachments/assets/71bc0b1a-45da-48e1-a8cb-4c45420efba7" width="50"> 
 <img src="https://github.com/user-attachments/assets/9b0b75e6-8fcf-4943-ad37-d32695271dd6" width="50"> 
@@ -128,7 +128,7 @@ Author: Google, <a href="https://github.com/inotia00">inotia00</a>, <a href="htt
 Author: <a href="https://github.com/TeamVanced">Vanced Team</a>, <a href="https://www.figma.com/community/file/1166831539721848736?ref=svgrepo.com" target="_blank">Solar Icons</a> (<a href="https://www.figma.com/@480design">480 Design</a> & <a href="https://www.figma.com/@voidrainbow">R4IN80W</a>), <a href="https://github.com/anddea">anddea</a>
 
 <img src="https://github.com/user-attachments/assets/71b0ccd9-6f9f-48aa-a751-ae21a5ed1e8e" width="50"> 
-<img src="https://github.com/user-attachments/assets/2af837d5-dd49-470a-abde-5af545953973" width="50"> 
+<img src="https://github.com/user-attachments/assets/d55314d0-48e1-43e2-bb8d-4449b52f1c6b" width="50"> 
 <img src="https://github.com/user-attachments/assets/4bc5c48c-6e82-4a64-8996-edbc4ca5ac56" width="50"> 
 <img src="https://github.com/user-attachments/assets/fdbbcaee-feaa-477d-8240-24ce763aac0e" width="50"> 
 <img src="https://github.com/user-attachments/assets/3588a468-3a25-4cac-a901-8ba5e0f4f3c9" width="50"> 
@@ -147,7 +147,7 @@ Author: <a href="https://github.com/TeamVanced">Vanced Team</a>, <a href="https:
 Author: Google, <a href="https://github.com/anddea">anddea</a>
 
 <img src="https://github.com/user-attachments/assets/71b0ccd9-6f9f-48aa-a751-ae21a5ed1e8e" width="50"> 
-<img src="https://github.com/user-attachments/assets/6541f09c-f125-411c-872b-3cea8a9f7a8a" width="50"> 
+<img src="https://github.com/user-attachments/assets/a953a35d-9d9b-4255-a87f-5f4332f4c49d" width="50">
 <img src="https://github.com/user-attachments/assets/177c1236-f9b2-436e-919c-e9062df5b218" width="50"> 
 <img src="https://github.com/user-attachments/assets/5099a654-2dd6-4956-8175-c930d35ba534" width="50"> 
 <img src="https://github.com/user-attachments/assets/5967e63d-2b94-4cde-bb73-81f631be59f8" width="50"> 
