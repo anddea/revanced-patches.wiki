@@ -1,3 +1,6 @@
+> [!WARNING]
+> [RVX](https://github.com/inotia00/revanced-patches/) has been discontinued and this information is no longer relevant. This page is retained for archival purposes only.
+
 [RVX](https://github.com/inotia00/revanced-patches/) includes additional features beyond the original [ReVanced](https://github.com/revanced/revanced-patches) and [Morphe](https://github.com/MorpheApp/morphe-patches), and this project further enhances RVX with even more features. Previously, this project introduced some features that have since been adopted and moved to the projects mentioned above. Keep in mind that enabling more features can reduce the performance of the patched app.
 
 ### Unique features:
