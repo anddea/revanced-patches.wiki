@@ -1,4 +1,14 @@
-To patch with Morphe Manager or URV Manager, add this source bundle link (click the folder icon button, then the plus button to add the remote source):
+### Morphe Manager:
+Main branch: https://morphe.software/add-source?github=anddea/revanced-patches \
+Dev branch: https://morphe.software/add-source?github=anddea/revanced-patches/tree/dev
+
+### Patch bundle (Morphe Manager or URV Manager)
+_(paste in sources)_
+
+Main branch
+```
+https://github.com/anddea/revanced-patches/patches-bundle.json
+```
 
 Dev branch
 ```
