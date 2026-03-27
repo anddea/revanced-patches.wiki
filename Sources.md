@@ -1,4 +1,6 @@
 ### Morphe Manager:
+_(click the link)_ 
+
 Main branch: https://morphe.software/add-source?github=anddea/revanced-patches \
 Dev branch: https://morphe.software/add-source?github=anddea/revanced-patches/tree/dev
 
