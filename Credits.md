@@ -30,6 +30,7 @@ These projects may or may not exchange features with one another. For more detai
 | [Revancify](https://github.com/decipher3114/Revancify) | patching tool |
 | [ReX Patches](https://github.com/YT-Advanced/ReX-patches) | adaptation, fork of RVX |
 | [RVX Builder](https://github.com/inotia00/rvx-builder) | patching tool, fork of ReVanced Builder |
+| [RVX Legacy](https://github.com/DiogoGra/revanced-patches-legacy) | patches for YouTube v19.16 |
 | [RVX](https://github.com/inotia00/revanced-patches/tree/dev) by [inotia00](https://github.com/inotia00) | adaptation, fork of ReVanced |
 | [SponsorBlock](https://sponsor.ajay.app/) | integration |
 | [Team NewPipe](https://github.com/TeamNewPipe) | adaptation |
