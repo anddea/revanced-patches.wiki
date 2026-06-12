@@ -1,12 +1,17 @@
 # Debug Logging Guide
 
-Follow these steps to enable debug logging and extract logs.
+## Internal settings
 
-## Steps
+1. **Enable Debug Logging**
+   - Go to **`RVX`** > **`Miscellaneous`** settings in your app.
+   - Enable all debug logging toggles.
+   - Then use **`Copy debug logs`** or **`Export debug logs`**.
+
+## Using ADB
 
 1. **Enable Debug Logging**
    - Go to **Miscellaneous** settings in your app.
-   - Enable both debug logging toggles.
+   - Enable all debug logging toggles.
 
 2. **Set Up ADB**
    - Connect your device to your PC.
