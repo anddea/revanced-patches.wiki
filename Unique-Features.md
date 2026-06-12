@@ -1,7 +1,7 @@
 > [!WARNING]
-> [RVX](https://github.com/inotia00/revanced-patches/) has been discontinued and this information is no longer relevant. This page is retained for archival purposes only.
+> [RVX](https://github.com/inotia00/revanced-patches/) has been discontinued and this information may no longer be accurate compared to other projects. This page is retained for archival purposes only.
 
-[RVX](https://github.com/inotia00/revanced-patches/) includes additional features beyond the original [ReVanced](https://github.com/revanced/revanced-patches) and [Morphe](https://github.com/MorpheApp/morphe-patches), and this project further enhances RVX with even more features. Previously, this project introduced some features that have since been adopted and moved to the projects mentioned above. Keep in mind that enabling more features can reduce the performance of the patched app.
+[RVX](https://github.com/inotia00/revanced-patches/) includes additional features beyond the original [ReVanced](https://github.com/revanced/revanced-patches) or [Morphe](https://github.com/MorpheApp/morphe-patches), and this project further enhances RVX with even more features. Previously, this project introduced some features that have since been adopted and moved to the projects mentioned above. Keep in mind that enabling more features can reduce the performance of the patched app.
 
 ### Unique features:
 
@@ -26,6 +26,7 @@
 > - **`Swipe controls`**: _Settings for horizontal swipe for playback speed control and video seeking_
 > - **`Swipe controls`**: _Settings to adjust swipe distance for sensitivity control of brightness, volume, speed and seek swipe gestures_
 > - **`Theme`**: _`Pale Blue`, `Pale Green`, `Pale Yellow` colors_
+> - **`Toolbar components`**: _Channel search_
 > - **`Visual preferences icons`**: _Updated and new icons_
 > - **`Voice Over Translation`**: _Yandex voice-over translation_ (by [Jav1x](https://github.com/Jav1x))
 
@@ -51,7 +52,8 @@
 > [!CAUTION]
 > _Do not share API keys with others_
 
-> [!TIP]
+<details><summary>Old</summary>
+
 > #### Spotify
 > - [Patches from ReVanced](https://revanced.app/patches?pkg=com.spotify.music)
 > - **`Custom branding name`**
@@ -60,8 +62,9 @@
 > - **`Sanitize sharing links`**: _A different implementation (works on newer Spotify versions)_
 > - **`Unlock Premium`**: _Track skipping unlocked_
 
-> [!WARNING]
 > #### NetWall
 > - **`Unlock Premium`**
 
 > _In comparison with RVX, some icons have been updated, improved, and cleaned of unnecessary metadata. Additionally, some settings and default options for some patches have been modified._
+
+</details>
