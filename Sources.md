@@ -1,10 +1,4 @@
-### Morphe Manager:
-_(click the link)_ 
-
-Main branch: https://morphe.software/add-source?github=anddea/revanced-patches \
-Dev branch: https://morphe.software/add-source?github=anddea/revanced-patches/tree/dev
-
-### Patch bundle (Morphe Manager or URV Manager)
+### Patch bundle (URV Manager, etc.)
 _(paste in sources)_
 
 Main branch
@@ -17,40 +11,12 @@ Dev branch
 https://github.com/anddea/revanced-patches/blob/dev/patches-bundle.json
 ```
 
-<details><summary>For older versions of patching tools</summary>
-<br>
+<details><summary>Other</summary>
 
-To patch with the ReVanced/RVX Manager, Revancify or rvx-builder, the sources must be set as follows:
+### Morphe Manager:
+_(click the link)_ 
 
-**Patches organization:**
-```
-anddea
-```
-
-**Patches source:**
-```
-revanced-patches
-```
-
-<details><summary>For older versions of patching tools</summary>
-<br>
-
-**Integrations organization:**
-```
-anddea
-```
-
-**Integrations source:**
-```
-revanced-integrations
-```
-
-<details>
-<summary><strong>Screenshot</strong></summary>
-<br>
-<img src="https://github.com/user-attachments/assets/69a0e32f-76af-4dae-bc46-7dce35192f9d" alt="source_example" width="500"/>
-</details>
-
-</details>
+Main branch: https://morphe.software/add-source?github=anddea/revanced-patches \
+Dev branch: https://morphe.software/add-source?github=anddea/revanced-patches/tree/dev
 
 </details>
