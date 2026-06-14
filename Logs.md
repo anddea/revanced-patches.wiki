@@ -7,6 +7,15 @@
    - Enable all debug logging toggles.
    - Then use **`Copy debug logs`** or **`Export debug logs`**.
 
+## Using third-party tools
+
+1. **Enable Debug Logging**
+   - Go to **`RVX`** > **`Miscellaneous`** settings in your app.
+   - Enable all debug logging toggles.
+
+2. **Download third-party tool**
+   - You can use a tool like [LogFox](https://github.com/F0x1d/LogFox) that offers additional filters. It is recommended to use it with Shizuku for more detailed logs. Note that without Shizuku, some logs might not be visible depending on your ROM, OS, or Vendor.
+
 ## Using ADB
 
 1. **Enable Debug Logging**
