@@ -8,6 +8,14 @@ To summarize videos before opening them:
 
 When you click the three-dot menu and select `Download`, a custom menu will open featuring the `Summarize` button. You can summarize multiple videos simultaneously, then return to read all the summaries at once. Keep your API limits in mind.
 
+## Channel search
+
+On channel pages, tapping search asks for a query and runs native YouTube search scoped to that channel. The neutral `Search YouTube` button does normal YouTube search. Off-channel, search falls back to YouTube’s regular search UI.
+
+There are two methods controlled with `Use WebView for channel search` setting:
+1. Enabled: Channel search opens the mobile web channel search page.
+2. Disabled: Channel search uses native YouTube search. This will show some irrelevant results.
+
 ## Custom filters
 
 Custom filters should be separated by newline.
