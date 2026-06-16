@@ -1,13 +1,28 @@
+# Unique Features
+
+> [!TIP]
+> Prominent features originated in this project; some have been ported, while others have not:
+> - Channel search
+> - Gemini (video summary and transcription)
+> - Horizontal gestures for speed and seek + other improvements to gestures, like selecatble active zones
+> - Icons in settings
+> - Search in settings
+> - Select filters and patches
+> - Select overlay buttons
+> - UI/UX design improvements (redesigned icons, color picker, SponsorBlock, settings structure)
+> - Yandex VOT _(by [Jav1x](https://github.com/Jav1x) and [anddea](https://github.com/anddea))_
+> 
+> Before this project, the author contributed several other notable works. Generally, the author focuses on developing highly requested features that have been neglected for years. Rather than reinventing the wheel, the goal is to build what is missing, including the features listed above. Consequently, if you see these features implemented elsewhere, you will know where they originated.
+
+<details><summary>Old and more detailed</summary>
+
 > [!WARNING]
 > [RVX](https://github.com/inotia00/revanced-patches/) has been discontinued and this information may no longer be accurate compared to other projects as RVX always had more features than competitors.
 
 [RVX](https://github.com/inotia00/revanced-patches/) includes additional features beyond the original [ReVanced](https://github.com/revanced/revanced-patches) or [Morphe](https://github.com/MorpheApp/morphe-patches), and this project further enhances RVX with even more features. Previously, this project introduced some features that have since been adopted and moved to the projects mentioned above. Keep in mind that enabling more features can reduce the performance of the patched app.
 
-### Unique features:
-
 > - **`Translations`**: _A setting that redirects to the translation web app_
 
-> [!NOTE]
 > #### YouTube
 > - **`Description components`**: _Setting to hide Hype points_
 > - **`Feed components`**: _Setting to hide subscriptions section header (Visit community & Visit channel)_ 
@@ -31,7 +46,6 @@
 > - **`Visual preferences icons`**: _Updated and new icons_
 > - **`Voice Over Translation`**: _Yandex voice-over translation_ (by [Jav1x](https://github.com/Jav1x))
 
-> [!IMPORTANT]
 > #### YT & YTM
 > - **"Don't show again"** _option for GMSCore battery optimization dialog + setting in_ `RVX > Misc`
 > - [Icons](https://github.com/anddea/revanced-patches/wiki/Icons)
@@ -67,5 +81,7 @@
 > - **`Unlock Premium`**
 
 > _In comparison with RVX, some icons have been updated, improved, and cleaned of unnecessary metadata. Additionally, some settings and default options for some patches have been modified._
+
+</details>
 
 </details>
