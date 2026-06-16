@@ -1,7 +1,7 @@
 Welcome to the Wiki!
 
 - [Usage](https://github.com/anddea/revanced-patches/wiki/Usage)
-    - [Unique features](https://github.com/anddea/revanced-patches/wiki/Unique-features)
+    - [Original features](https://github.com/anddea/revanced-patches/wiki/Original-Features)
     - [Tips](https://github.com/anddea/revanced-patches/wiki/Tips) _+ custom filters_
     - [Logs](https://github.com/anddea/revanced-patches/wiki/Logs) _guide to gather logs_
 
