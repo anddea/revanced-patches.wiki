@@ -4,15 +4,15 @@
 > Prominent features originated in this project; some have been ported, while others have not:
 > - Channel search
 > - Gemini (video summary and transcription)
-> - Horizontal gestures for speed and seek + other improvements to gestures, like selecatble active zones
+> - Horizontal gestures for speed and seek + other improvements to gestures, like selectable active zones
 > - Icons in settings
 > - Search in settings
 > - Select filters and patches
 > - Select overlay buttons
 > - UI/UX design improvements (redesigned icons, color picker, SponsorBlock, settings structure)
 > - Yandex VOT _(by [Jav1x](https://github.com/Jav1x) and [anddea](https://github.com/anddea))_
-> 
-> Before this project, the author contributed several other notable works. Generally, the author focuses on developing highly requested features that have been neglected for years. Rather than reinventing the wheel, the goal is to build what is missing, including the features listed above. Consequently, if you see these features implemented elsewhere, you will know where they originated.
+
+Generally, the author focuses on developing highly requested features that have been neglected for years. Rather than reinventing the wheel, the goal is to build what is missing, including the features listed above.
 
 <details><summary>Old and more detailed</summary>
 
