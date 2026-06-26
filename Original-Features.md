@@ -6,9 +6,10 @@
 > - Gemini (video summary and transcription)
 > - Horizontal gestures for speed and seek + other improvements to gestures, like selectable active zones
 > - Icons in settings
+> - Scrollable and adjustable overlay buttons
 > - Search in settings
 > - Select filters and patches
-> - Select overlay buttons
+> - Select overlay buttons (external downloader (second, on long click), Gemini, loop (with sharable link), play all, improvements to speed and whitelist features)
 > - UI/UX design improvements (redesigned icons, color picker, SponsorBlock, settings structure)
 > - Yandex VOT _(by [Jav1x](https://github.com/Jav1x) and [anddea](https://github.com/anddea))_
 
