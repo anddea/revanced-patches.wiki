@@ -18,12 +18,13 @@ There are two methods controlled with `Use WebView for channel search` setting:
 
 ## Loop video
 
-There is a dedicated loop button in `RVX` > `Player` > `Player buttons`. 
+There is a dedicated loop button in `RVX` > `Player` > `Player buttons`.
 
-In player:
-- Tap the button once to set the start time, and tap it again to set the end time and loop that segment. 
-- Tap a third time to clear the loop. 
-- Press and hold the button to copy the video URL with your custom start and end parameters. This shareable link will automatically loop the video segment, even if the recipient does not have the loop button enabled.
+In the player:
+- Tap once to set the start time.
+- Tap again to set the end time and loop that segment.
+- Tap a third time to clear the loop.
+- Press and hold to copy the video URL with your custom start and end parameters. _This shareable link will automatically loop the video segment, even if the recipient does not have the loop button enabled._
 
 ## Custom filters
 
