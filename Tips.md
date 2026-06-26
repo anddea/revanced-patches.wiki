@@ -24,7 +24,7 @@ In the player:
 - Tap once to set the start time.
 - Tap again to set the end time and loop that segment.
 - Tap a third time to clear the loop.
-- Press and hold to copy the video URL with your custom start and end parameters. _This shareable link will automatically loop the video segment, even if the recipient does not have the loop button enabled._
+- Press and hold to copy the video URL with your custom start and end parameters. _This shareable link automatically loops the video segment, even if the recipient does not have the loop button enabled, provided they are using RVX version `v4.2.0-dev.1` or higher._
 
 ## Custom filters
 
