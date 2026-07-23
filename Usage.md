@@ -11,6 +11,9 @@ Dev branch
 https://github.com/anddea/revanced-patches/blob/dev/patches-bundle.json
 ```
 
+> [!TIP]
+> You can find these patches in URV Manager by going to the `Patch Bundles` tab and clicking the `Globe` icon.
+
 <details><summary>Other</summary>
 
 ### Morphe Manager:
