@@ -26,6 +26,12 @@ In the player:
 - Tap a third time to clear the loop.
 - Press and hold to copy the video URL with your custom start and end parameters. _This shareable link automatically loops the video segment, even if the recipient does not have the loop button enabled, provided they are using RVX version `v4.2.0-dev.1` or higher. For anyone not using RVX, the video will just play normally from the starting timestamp until the end._
 
+## Overlay buttons
+
+Starting from [v4.2.0-dev.1](https://github.com/anddea/revanced-patches/releases/tag/v4.2.0-dev.1), overlay buttons have adjustable `Max buttons in landscape` (default 5) and `Max buttons in portrait` (default 3) settings.
+
+Swipe horizontally to reveal any buttons exceeding this limit.
+
 ## Custom filters
 
 Custom filters should be separated by newline.
