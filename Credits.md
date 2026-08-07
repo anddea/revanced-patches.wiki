@@ -8,7 +8,7 @@
 > [Francesco](https://github.com/Francesco146) and [Rufusin](https://github.com/rufusin) for helping maintain this project; \
 > [Jav1x](https://github.com/Jav1x) for helping maintain the `Voice Over Translations` patch; \
 > [Xisr](https://github.com/Xisrr1) for community management; \
-> Members of our community on GitHub, Reddit, 4PDA, DCinside, and other platforms for their support, bug reports, feature requests, and for helping other community members.
+> Members of our community on GitHub, Telegram, Reddit, 4PDA, DCinside, and other platforms for their support, bug reports, feature requests, and for helping other community members.
 
 These projects may or may not exchange features with one another. For more details, check their **credits** / **contributors** lists. There are people behind the code - not organizations or projects.
 
@@ -26,10 +26,11 @@ These projects may or may not exchange features with one another. For more detai
 | [Apktool](https://github.com/ibotpeaches/apktool) | tool |
 | [ARSCLib](https://github.com/REAndroid/ARSCLib) | tool |
 | [Gemini by Google](https://gemini.google.com/) | integration |
-| [jadx](https://github.com/skylot/jadx) | tool |
 | [J2V8 by EclipseSource](https://github.com/eclipsesource/J2V8) | integration |
 | [J2V8 by YNAB](https://github.com/ynab/J2V8) | integration, fork of EclipseSource |
-| [Morphe](https://morphe.software/) | adaptation, fork of ReVanced |
+| [jadx](https://github.com/skylot/jadx) | tools |
+| [JetBrains](https://www.jetbrains.com/) | tools |
+| [Morphe](https://morphe.software/) | adaptation, tools, fork of ReVanced |
 | [morphe-portal-patch](https://github.com/andronedev/morphe-portal-patch) | adaptation, fork of Morphe |
 | [Return YouTube Dislike](https://returnyoutubedislike.com/) | integration |
 | [ReVanced Builder](https://github.com/reisxd/revanced-builder) | patching tool |
@@ -46,6 +47,5 @@ These projects may or may not exchange features with one another. For more detai
 | [URV Manager](https://github.com/Jman-Github/Universal-ReVanced-Manager) | patching tool |
 | [Yandex VOT](https://github.com/ilyhalight/voice-over-translation) | adaptation & integration, based on [VOT by Yandex](https://browser.yandex.ru/c/video-translation) |
 | [yt-dlp](https://github.com/yt-dlp) | adaptation |
-| **Reddit** | main actor |
 | **Vanced** | adaptation |
 | **YouTube and YT Music by Google** | main actor |
