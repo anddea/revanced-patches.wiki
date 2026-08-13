@@ -8,6 +8,8 @@ To summarize videos before opening them:
 
 When you click the three-dot menu and select `Download`, a custom menu will open featuring the `Summarize` button. You can summarize multiple videos simultaneously, then return to read all the summaries at once. Keep your API limits in mind.
 
+---
+
 ## Channel search
 
 On channel pages, tapping search asks for a query and runs native YouTube search scoped to that channel. The neutral `Search YouTube` button does normal YouTube search. Off-channel, search falls back to YouTube’s regular search UI.
@@ -31,6 +33,12 @@ In the player:
 Starting from [v4.2.0-dev.1](https://github.com/anddea/revanced-patches/releases/tag/v4.2.0-dev.1), overlay buttons have adjustable `Max buttons in landscape` (default 5) and `Max buttons in portrait` (default 3) settings.
 
 Swipe horizontally to reveal any buttons exceeding this limit.
+
+## Slider settings
+
+Slide to adjust. Tap and hold, or slide and hold, for precise adjustment. Tap the setting title, summary, or value to enter a value manually.
+
+---
 
 ## Custom filters
 
