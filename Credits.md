@@ -5,7 +5,7 @@
 
 > [!IMPORTANT]
 > Special thanks to \
-> [COOLak](https://github.com/COOLak), [Francesco](https://github.com/Francesco146) and [Rufusin](https://github.com/rufusin) for helping maintain this project; \
+> [COOLak](https://github.com/COOLak), [Francesco](https://github.com/Francesco146), [lavinhoque33](https://github.com/lavinhoque33) and [Rufusin](https://github.com/rufusin) for helping maintain this project; \
 > [Jav1x](https://github.com/Jav1x) for helping maintain the `Voice Over Translations` patch; \
 > [Xisr](https://github.com/Xisrr1) for community management; \
 > Members of our community on GitHub, Telegram, Reddit, 4PDA, DCinside, and other platforms for their support, bug reports, feature requests, and for helping other community members.
