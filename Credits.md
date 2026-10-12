@@ -1,21 +1,18 @@
-**Other projects that made this project possible**
-
 > [!NOTE]
 > If your project relates to this one in any way, please [reach out](https://github.com/anddea/revanced-patches/issues) so we can add it to the list.
 
 > [!IMPORTANT]
+> - Check the **[contributors](https://github.com/anddea/revanced-patches/graphs/contributors)** of this project.  
+> - Check the credits for the **[icons](https://github.com/anddea/revanced-patches/wiki/Icons)**.
+>
 > Special thanks to \
-> [COOLak](https://github.com/COOLak), [Francesco](https://github.com/Francesco146), [lavinhoque33](https://github.com/lavinhoque33) and [Rufusin](https://github.com/rufusin) for helping maintain this project; \
-> [Jav1x](https://github.com/Jav1x) for helping maintain the `Voice Over Translations` patch; \
+> [COOLak](https://github.com/COOLak), [Francesco](https://github.com/Francesco146), [Jav1x](https://github.com/Jav1x), [kondratjev](https://github.com/kondratjev), [lavinhoque33](https://github.com/lavinhoque33) and [Rufusin](https://github.com/rufusin) for helping maintain this project; \
 > [Xisr](https://github.com/Xisrr1) for community management; \
 > Members of our community on GitHub, Telegram, Reddit, 4PDA, DCinside, and other platforms for their support, bug reports, feature requests, and for helping other community members.
 
+**Other projects that made this project possible**
+
 These projects may or may not exchange features with one another. For more details, check their **credits** / **contributors** lists. There are people behind the code - not organizations or projects.
-
-- Check the **[contributors](https://github.com/anddea/revanced-patches/graphs/contributors)** of this project.  
-- Check the credits for the **[icons](https://github.com/anddea/revanced-patches/wiki/Icons)**.
-
-**Projects**
 
 [Awesome Morphe](https://github.com/nvbangg/awesome-morphe) by nvbangg \
 [Awesome ReVanced](https://github.com/Jman-Github/Awesome-ReVanced) by Jman
