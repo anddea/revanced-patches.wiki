@@ -10,12 +10,15 @@
 > [Xisr](https://github.com/Xisrr1) for community management; \
 > Members of our community on GitHub, Telegram, Reddit, 4PDA, DCinside, and other platforms for their support, bug reports, feature requests, and for helping other community members.
 
-**Other projects that made this project possible**
-
-These projects may or may not exchange features with one another. For more details, check their **credits** / **contributors** lists. There are people behind the code - not organizations or projects.
+For other patches for different apps: \
+[Patch Bundle Registry](https://patch-bundles.jmancentral.com/) by Jman
 
 [Awesome Morphe](https://github.com/nvbangg/awesome-morphe) by nvbangg \
 [Awesome ReVanced](https://github.com/Jman-Github/Awesome-ReVanced) by Jman
+
+**Other projects that made this project possible**
+
+These projects may or may not exchange features with one another. For more details, check their **credits** / **contributors** lists. There are people behind the code - not organizations or projects.
 
 | Project | Contribution |
 |---------|--------------|
