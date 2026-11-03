@@ -30,12 +30,13 @@ These projects may or may not exchange features with one another. For more detai
 | [J2V8 by YNAB](https://github.com/ynab/J2V8) | integration, fork of EclipseSource |
 | [jadx](https://github.com/skylot/jadx) | tools |
 | [JetBrains](https://www.jetbrains.com/) | tools |
-| [Morphe](https://morphe.software/) | adaptation, tools, fork of ReVanced |
+| [Morphe](https://morphe.software/) | adaptation, tools, fork of ReVanced, from ReVanced contributor |
 | [morphe-portal-patch](https://github.com/andronedev/morphe-portal-patch) | adaptation, fork of Morphe |
 | [Return YouTube Dislike](https://returnyoutubedislike.com/) | integration |
 | [ReVanced Builder](https://github.com/reisxd/revanced-builder) | patching tool |
 | [ReVanced Patch Bundles](https://github.com/Jman-Github/ReVanced-Patch-Bundles) | patching tool |
 | [ReVanced](https://revanced.app/) | adaptation, fork of Vanced |
+| [Reseam](https://reseam.app/) | adaptation, fork of ReVanced, from ReVanced contributors |
 | [Revancify by Xisr](https://github.com/Xisrr1/Revancify-Xisr) | patching tool, fork of Revancify |
 | [Revancify](https://github.com/decipher3114/Revancify) | patching tool |
 | [ReX Patches](https://github.com/YT-Advanced/ReX-patches) | adaptation, fork of RVX |
