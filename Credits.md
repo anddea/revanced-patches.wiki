@@ -45,3 +45,30 @@ These projects may or may not exchange features with one another. For more detai
 | [yt-dlp](https://github.com/yt-dlp) | adaptation |
 | **Vanced** | adaptation |
 | **YouTube and YT Music by Google** | main actor |
+
+
+```mermaid
+graph TD
+    %% Base Lineage
+    Vanced[YouTube Vanced] -->|Project Discontinued| ReVanced[ReVanced Project]
+    
+    %% Main Lineage Splitting
+    ReVanced --> RVX[RVX<br>ReVanced Extended]
+    ReVanced --> Morphe[Morphe Project]
+    ReVanced --> Reseam[Reseam Patcher]
+
+    %% Bidirectional Feature Sharing / Porting
+    ReVanced <-->|Porting Features| RVX
+    ReVanced <-->|Porting Features| Morphe
+    ReVanced <-->|Porting Features| Reseam
+    RVX <-->|Porting Features| Morphe
+    RVX <-->|Porting Features| Reseam
+    Morphe <-->|Porting Features| Reseam
+
+    %% Styling and Layout Clean Up
+    style Vanced fill:#3a1d3a,stroke:#f9f,stroke-width:2px,color:#fff
+    style ReVanced fill:#1f2d42,stroke:#bbf,stroke-width:2px,color:#fff
+    style RVX fill:#1b3a24,stroke:#dfd,stroke-width:2px,color:#fff
+    style Morphe fill:#3b1e1e,stroke:#fdd,stroke-width:2px,color:#fff
+    style Reseam fill:#3a351a,stroke:#ffd,stroke-width:2px,color:#fff
+```
